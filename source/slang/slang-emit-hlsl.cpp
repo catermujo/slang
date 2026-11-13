@@ -1697,7 +1697,7 @@ static bool _canEmitExport(const Profile& profile)
     Super::emitFuncDecorationsImpl(func);
 }
 
-// DUMBAI: FXC may fail while flattening retained helper calls that read global memory,
+// FXC may fail while flattening retained helper calls that read global memory,
 // including constant buffers; the failure also depends on the emitted #line locations.
 // Preserve the IR's control flow around these calls. For example,
 // `enabled && loadUav()` lowers to a call in one successor block; FXC otherwise reports
@@ -1765,7 +1765,7 @@ void HLSLSourceEmitter::emitFuncDecorationImpl(IRDecoration* decoration)
     switch (decoration->getOp())
     {
     case kIROp_NoInlineDecoration:
-        // DUMBAI: DXC rejects retained shader helpers with vector or struct parameters during DXIL
+        // DXC rejects retained shader helpers with vector or struct parameters during DXIL
         // validation.
         if (getTargetReq()->getTarget() != CodeGenTarget::DXIL &&
             getTargetReq()->getTarget() != CodeGenTarget::DXILAssembly)

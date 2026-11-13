@@ -10,7 +10,7 @@ cbuffer Params : register(b0)
     uint index;
 };
 
-// DUMBAI: Same-line statements reproduce FXC's line-sensitive flattening failure.
+// Same-line statements reproduce FXC's line-sensitive flattening failure.
 bool enabled()
 {
     if (mode == 0xffffffffu) return true;

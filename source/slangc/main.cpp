@@ -119,7 +119,7 @@ SLANG_TEST_TOOL_API SlangResult innerMain(
     return res;
 }
 
-// DUMBAI: Frame UTF-8 arguments and captured output independently of shell quoting and Windows text
+// Frame UTF-8 arguments and captured output independently of shell quoting and Windows text
 // mode.
 static bool readBatchUInt(UInt32& value)
 {
@@ -160,7 +160,7 @@ static SlangResult serveBatch(StdWriters* defaultWriters)
     if (fwrite("SLB1", 1, 4, stdout) != 4 || fflush(stdout) != 0)
         return SLANG_FAIL;
 
-    // DUMBAI: Each request retains the CLI's isolated compile request while sharing only built-in
+    // Each request retains the CLI's isolated compile request while sharing only built-in
     // modules.
     for (;;)
     {
