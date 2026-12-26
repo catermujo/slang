@@ -619,6 +619,9 @@ if(_dxc_build_from_source)
         # Passing it here covers single-config generators (Ninja).
         -DCMAKE_BUILD_TYPE=MinSizeRel
         -DHLSL_COPY_GENERATED_SOURCES=OFF
+        # Skip regenerating/verifying checked-in DXC sources against the host's
+        # clang-format, whose formatting can differ from the version DXC used.
+        -DHLSL_DISABLE_SOURCE_GENERATION=ON
         -DLLVM_INCLUDE_TESTS=OFF
         -DCLANG_INCLUDE_TESTS=OFF
         -DLLVM_ENABLE_WARNINGS=OFF
