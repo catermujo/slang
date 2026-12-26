@@ -171,3 +171,10 @@ replay-capture
 
 # Checkout of shader-slang/spec used by the generated-tests lint (CI)
 /spec-checkout/
+
+# Checked-in prebuilt toolchains per host platform (<os>_<arch>).
+!prebuilt/
+!prebuilt/**/
+!prebuilt/**
+!prebuilt/**/*.exe
+!prebuilt/**/*.dll
